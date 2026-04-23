@@ -27,4 +27,8 @@ public class Test {
         return total;
     }
 
+    public  static void main(String[] args) {
+        System.out.println("Test doc");
+    }
+
 }
